@@ -1,8 +1,8 @@
 {
  "teams": {
   "1": {
-   "waiver": 33,
-   "drops": 36,
+   "waiver": 36,
+   "drops": 39,
    "free_agent": 5,
    "trades": 2
   },
@@ -18,7 +18,7 @@
    "free_agent": 4
   },
   "9": {
-   "waiver": 22,
+   "waiver": 23,
    "drops": 25,
    "free_agent": 2
   },
@@ -30,9 +30,9 @@
   },
   "6": {
    "free_agent": 3,
-   "drops": 32,
+   "drops": 33,
    "trades": 3,
-   "waiver": 29
+   "waiver": 30
   },
   "10": {
    "waiver": 22,
@@ -70,6 +70,17 @@
  },
  "players": [
   {
+   "name": "DeMario Douglas",
+   "pos": "WR",
+   "teams": [
+    "9",
+    "10",
+    "6",
+    "1"
+   ],
+   "adds": 4
+  },
+  {
    "name": "Matt Gay",
    "pos": "K",
    "teams": [
@@ -99,16 +110,6 @@
     "11"
    ],
    "adds": 4
-  },
-  {
-   "name": "DeMario Douglas",
-   "pos": "WR",
-   "teams": [
-    "9",
-    "10",
-    "6"
-   ],
-   "adds": 3
   },
   {
    "name": "Jake Ferguson",
