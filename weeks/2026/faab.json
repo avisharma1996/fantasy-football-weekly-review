@@ -3057,6 +3057,25 @@
   },
   {
    "week": 12,
+   "player": "4017",
+   "roster": "3",
+   "bid": 8,
+   "at": 1795939520068,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Deshaun Watson",
+   "pos": "QB",
+   "outbid": [
+    {
+     "roster": "6",
+     "bid": 0
+    }
+   ]
+  },
+  {
+   "week": 12,
    "player": "6819",
    "roster": "1",
    "bid": 6,
