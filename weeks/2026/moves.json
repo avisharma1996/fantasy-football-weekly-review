@@ -2,8 +2,8 @@
  "teams": {
   "1": {
    "waiver": 36,
-   "drops": 39,
-   "free_agent": 5,
+   "drops": 41,
+   "free_agent": 7,
    "trades": 2
   },
   "7": {
@@ -19,7 +19,7 @@
   },
   "9": {
    "waiver": 23,
-   "drops": 26,
+   "drops": 27,
    "free_agent": 2
   },
   "5": {
@@ -53,8 +53,8 @@
   },
   "3": {
    "waiver": 9,
-   "drops": 15,
-   "free_agent": 7
+   "drops": 16,
+   "free_agent": 8
   },
   "12": {
    "waiver": 15,
@@ -69,6 +69,17 @@
   }
  },
  "players": [
+  {
+   "name": "Michael Mayer",
+   "pos": "TE",
+   "teams": [
+    "9",
+    "6",
+    "10",
+    "3"
+   ],
+   "adds": 5
+  },
   {
    "name": "DeMario Douglas",
    "pos": "WR",
@@ -88,16 +99,6 @@
     "2",
     "9",
     "3"
-   ],
-   "adds": 4
-  },
-  {
-   "name": "Michael Mayer",
-   "pos": "TE",
-   "teams": [
-    "9",
-    "6",
-    "10"
    ],
    "adds": 4
   },
