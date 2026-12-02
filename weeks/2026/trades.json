@@ -90,14 +90,14 @@
     "players": [
      {
       "player": "5892",
-      "pts": 13.9,
+      "pts": 19.8,
       "name": "David Montgomery",
       "pos": "RB"
      }
     ],
     "picks": [],
     "faab": 0,
-    "total": 13.9
+    "total": 19.8
    }
   ]
  },
@@ -124,14 +124,14 @@
     "players": [
      {
       "player": "7525",
-      "pts": 23.6,
+      "pts": 61.1,
       "name": "DeVonta Smith",
       "pos": "WR"
      }
     ],
     "picks": [],
     "faab": 0,
-    "total": 23.6
+    "total": 61.1
    }
   ]
  },
@@ -150,21 +150,21 @@
      },
      {
       "player": "4034",
-      "pts": 98.2,
+      "pts": 114.8,
       "name": "Christian McCaffrey",
       "pos": "RB"
      }
     ],
     "picks": [],
     "faab": 0,
-    "total": 128.0
+    "total": 144.6
    },
    {
     "roster": "6",
     "players": [
      {
       "player": "12526",
-      "pts": 49.5,
+      "pts": 60.2,
       "name": "Tetairoa McMillan",
       "pos": "WR"
      },
@@ -177,7 +177,7 @@
     ],
     "picks": [],
     "faab": 15,
-    "total": 49.5
+    "total": 60.2
    }
   ]
  },
@@ -190,14 +190,14 @@
     "players": [
      {
       "player": "8138",
-      "pts": 71.7,
+      "pts": 90.7,
       "name": "James Cook III",
       "pos": "RB"
      }
     ],
     "picks": [],
     "faab": 0,
-    "total": 71.7
+    "total": 90.7
    },
    {
     "roster": "6",
@@ -210,14 +210,14 @@
      },
      {
       "player": "6790",
-      "pts": 40.9,
+      "pts": 66.6,
       "name": "D'Andre Swift",
       "pos": "RB"
      }
     ],
     "picks": [],
     "faab": 0,
-    "total": 61.1
+    "total": 86.8
    }
   ]
  }

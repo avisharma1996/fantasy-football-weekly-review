@@ -1,0 +1,1235 @@
+{
+  "league": "Red Vines",
+  "league_avatar": "https://sleepercdn.com/avatars/thumbs/b5c098ca50afc79d77f165822135504f",
+  "season": "2026",
+  "week": 12,
+  "median_game": true,
+  "teams": {
+    "1": {
+      "name": "Baltimore Avians",
+      "manager": "avian96",
+      "owner": "1129665810802278400",
+      "avatar": "https://sleepercdn.com/uploads/fc842cde09b52fdae012a1ce136d4098.jpg",
+      "wins": 13,
+      "losses": 11,
+      "ties": 0,
+      "pf": 1501.74,
+      "opps": [
+        "3",
+        "4",
+        "12",
+        "6",
+        "11",
+        "2",
+        "5",
+        "8",
+        "9",
+        "10",
+        "7",
+        "3"
+      ],
+      "left_opps": [
+        "4",
+        "12"
+      ],
+      "pos_pts": {
+        "QB": 294.36,
+        "RB": 586.7,
+        "WR": 294.38,
+        "TE": 135.3,
+        "K": 114.0,
+        "DEF": 77.0
+      },
+      "odds": {
+        "playoffs": 93.58,
+        "bye": 0.0,
+        "semis": 50.33,
+        "final": 25.52,
+        "champ": 13.72,
+        "settled": false
+      },
+      "scores": [
+        119.76,
+        100.78,
+        134.68,
+        150.62,
+        152.88,
+        110.52,
+        105.38,
+        141.08,
+        147.94,
+        127.56,
+        102.5,
+        108.04
+      ],
+      "streak": "L1",
+      "top": [
+        {
+          "name": "Joe Burrow",
+          "pos": "QB",
+          "rank": "QB1",
+          "pts": 277.34
+        },
+        {
+          "name": "Bijan Robinson",
+          "pos": "RB",
+          "rank": "RB5",
+          "pts": 205.5
+        },
+        {
+          "name": "Jaylen Warren",
+          "pos": "RB",
+          "rank": "RB16",
+          "pts": 143.9
+        }
+      ],
+      "top_week": [
+        {
+          "name": "Bijan Robinson",
+          "pos": "RB",
+          "rank": "RB9",
+          "pts": 25.3
+        },
+        {
+          "name": "Joe Burrow",
+          "pos": "QB",
+          "rank": "QB7",
+          "pts": 19.14
+        },
+        {
+          "name": "James Cook III",
+          "pos": "RB",
+          "rank": "RB11",
+          "pts": 19.0
+        }
+      ]
+    },
+    "2": {
+      "name": "Karans Sportsbook",
+      "manager": "kgids",
+      "owner": "1129574561793630208",
+      "avatar": "https://sleepercdn.com/uploads/0c9f8e1d162b4a620ef25c0be112ec3b.jpg",
+      "wins": 21,
+      "losses": 3,
+      "ties": 0,
+      "pf": 1528.5,
+      "opps": [
+        "8",
+        "9",
+        "10",
+        "7",
+        "3",
+        "1",
+        "12",
+        "6",
+        "11",
+        "4",
+        "5",
+        "8"
+      ],
+      "left_opps": [
+        "9",
+        "10"
+      ],
+      "pos_pts": {
+        "QB": 233.5,
+        "RB": 530.9,
+        "WR": 397.0,
+        "TE": 177.1,
+        "K": 120.0,
+        "DEF": 70.0
+      },
+      "odds": {
+        "playoffs": 100.0,
+        "bye": 98.55,
+        "semis": 99.28,
+        "final": 49.33,
+        "champ": 25.35,
+        "settled": false
+      },
+      "scores": [
+        101.02,
+        117.62,
+        128.74,
+        174.56,
+        113.96,
+        130.7,
+        148.94,
+        126.26,
+        125.66,
+        120.72,
+        110.36,
+        129.96
+      ],
+      "streak": "W4",
+      "top": [
+        {
+          "name": "Chuba Hubbard",
+          "pos": "RB",
+          "rank": "RB2",
+          "pts": 233.3
+        },
+        {
+          "name": "Tee Higgins",
+          "pos": "WR",
+          "rank": "WR6",
+          "pts": 156.2
+        },
+        {
+          "name": "George Kittle",
+          "pos": "TE",
+          "rank": "TE3",
+          "pts": 132.9
+        }
+      ],
+      "top_week": [
+        {
+          "name": "Chuba Hubbard",
+          "pos": "RB",
+          "rank": "RB2",
+          "pts": 42.0
+        },
+        {
+          "name": "Bryce Young",
+          "pos": "QB",
+          "rank": "QB6",
+          "pts": 20.16
+        },
+        {
+          "name": "Omarion Hampton",
+          "pos": "RB",
+          "rank": "RB12",
+          "pts": 18.9
+        }
+      ]
+    },
+    "3": {
+      "name": "Ankitty",
+      "manager": "bruhking123",
+      "owner": "1085126678843682816",
+      "avatar": "https://sleepercdn.com/uploads/8bc7ecc9ee2386a3eae7f7fa569bef5e.jpg",
+      "wins": 9,
+      "losses": 15,
+      "ties": 0,
+      "pf": 1252.88,
+      "opps": [
+        "1",
+        "12",
+        "6",
+        "11",
+        "2",
+        "5",
+        "8",
+        "9",
+        "10",
+        "7",
+        "4",
+        "1"
+      ],
+      "left_opps": [
+        "12",
+        "6"
+      ],
+      "pos_pts": {
+        "QB": 164.82,
+        "RB": 254.3,
+        "WR": 421.86,
+        "TE": 203.9,
+        "K": 111.0,
+        "DEF": 97.0
+      },
+      "odds": {
+        "playoffs": 0.28,
+        "bye": 0.0,
+        "semis": 0.15,
+        "final": 0.07,
+        "champ": 0.05,
+        "settled": false
+      },
+      "scores": [
+        97.82,
+        108.26,
+        147.78,
+        81.12,
+        97.1,
+        100.8,
+        126.28,
+        90.16,
+        111.18,
+        71.42,
+        107.1,
+        113.86
+      ],
+      "streak": "W2",
+      "top": [
+        {
+          "name": "Jaxon Smith-Njigba",
+          "pos": "WR",
+          "rank": "WR1",
+          "pts": 246.96
+        },
+        {
+          "name": "Brock Bowers",
+          "pos": "TE",
+          "rank": "TE4",
+          "pts": 124.8
+        },
+        {
+          "name": "Rome Odunze",
+          "pos": "WR",
+          "rank": "WR23",
+          "pts": 103.0
+        }
+      ],
+      "top_week": [
+        {
+          "name": "Rome Odunze",
+          "pos": "WR",
+          "rank": "WR3",
+          "pts": 23.7
+        },
+        {
+          "name": "Jaxon Smith-Njigba",
+          "pos": "WR",
+          "rank": "WR4",
+          "pts": 23.3
+        },
+        {
+          "name": "Michael Mayer",
+          "pos": "TE",
+          "rank": "TE1",
+          "pts": 15.8
+        }
+      ]
+    },
+    "4": {
+      "name": "Braelon Allen",
+      "manager": "nmadan",
+      "owner": "535242776309989376",
+      "avatar": "https://sleepercdn.com/uploads/911bf058585a0ae5eb84a0a1290e6db9.jpg",
+      "wins": 4,
+      "losses": 20,
+      "ties": 0,
+      "pf": 1079.14,
+      "opps": [
+        "5",
+        "1",
+        "8",
+        "12",
+        "9",
+        "6",
+        "10",
+        "11",
+        "7",
+        "2",
+        "3",
+        "5"
+      ],
+      "left_opps": [
+        "1",
+        "8"
+      ],
+      "pos_pts": {
+        "QB": 240.84,
+        "RB": 291.9,
+        "WR": 333.0,
+        "TE": 51.4,
+        "K": 50.0,
+        "DEF": 112.0
+      },
+      "odds": {
+        "playoffs": 0.0,
+        "bye": 0.0,
+        "semis": 0.0,
+        "final": 0.0,
+        "champ": 0.0,
+        "settled": false
+      },
+      "scores": [
+        132.46,
+        130.98,
+        105.14,
+        77.7,
+        98.62,
+        63.48,
+        70.4,
+        67.14,
+        84.28,
+        108.42,
+        67.26,
+        73.26
+      ],
+      "streak": "L7",
+      "top": [
+        {
+          "name": "Patrick Mahomes",
+          "pos": "QB",
+          "rank": "QB7",
+          "pts": 213.52
+        },
+        {
+          "name": "Jonathan Taylor",
+          "pos": "RB",
+          "rank": "RB8",
+          "pts": 188.0
+        },
+        {
+          "name": "Christian Watson",
+          "pos": "WR",
+          "rank": "WR4",
+          "pts": 157.6
+        }
+      ],
+      "top_week": [
+        {
+          "name": "Jonathan Taylor",
+          "pos": "RB",
+          "rank": "RB5",
+          "pts": 31.4
+        },
+        {
+          "name": "Patrick Mahomes",
+          "pos": "QB",
+          "rank": "QB28",
+          "pts": 7.16
+        },
+        {
+          "name": "Chris Godwin Jr.",
+          "pos": "WR",
+          "rank": "WR45",
+          "pts": 6.4
+        }
+      ]
+    },
+    "5": {
+      "name": "Amver Alert🚨",
+      "manager": "amver",
+      "owner": "1002009644597993472",
+      "avatar": "https://sleepercdn.com/uploads/e3425e39295d70e2c5d7e1ba90bcfa3d.jpg",
+      "wins": 11,
+      "losses": 13,
+      "ties": 0,
+      "pf": 1391.6,
+      "opps": [
+        "4",
+        "8",
+        "9",
+        "10",
+        "7",
+        "3",
+        "1",
+        "12",
+        "6",
+        "11",
+        "2",
+        "4"
+      ],
+      "left_opps": [
+        "8",
+        "9"
+      ],
+      "pos_pts": {
+        "QB": 274.0,
+        "RB": 340.1,
+        "WR": 497.6,
+        "TE": 87.9,
+        "K": 107.0,
+        "DEF": 85.0
+      },
+      "odds": {
+        "playoffs": 36.42,
+        "bye": 0.0,
+        "semis": 18.62,
+        "final": 9.45,
+        "champ": 5.3,
+        "settled": false
+      },
+      "scores": [
+        172.46,
+        141.52,
+        90.56,
+        134.22,
+        114.1,
+        99.3,
+        120.0,
+        113.96,
+        80.16,
+        86.74,
+        98.76,
+        139.82
+      ],
+      "streak": "W1",
+      "top": [
+        {
+          "name": "Josh Allen",
+          "pos": "QB",
+          "rank": "QB3",
+          "pts": 243.68
+        },
+        {
+          "name": "Amon-Ra St. Brown",
+          "pos": "WR",
+          "rank": "WR3",
+          "pts": 181.2
+        },
+        {
+          "name": "Ashton Jeanty",
+          "pos": "RB",
+          "rank": "RB12",
+          "pts": 164.4
+        }
+      ],
+      "top_week": [
+        {
+          "name": "DeVonta Smith",
+          "pos": "WR",
+          "rank": "WR1",
+          "pts": 37.5
+        },
+        {
+          "name": "Amon-Ra St. Brown",
+          "pos": "WR",
+          "rank": "WR7",
+          "pts": 18.1
+        },
+        {
+          "name": "Trevor Lawrence",
+          "pos": "QB",
+          "rank": "QB14",
+          "pts": 16.42
+        }
+      ]
+    },
+    "6": {
+      "name": "6 7",
+      "manager": "amach124",
+      "owner": "471050766644146176",
+      "avatar": "https://sleepercdn.com/uploads/6ebe8bc60afe12ce369e7b3acd0c692f.jpg",
+      "wins": 12,
+      "losses": 12,
+      "ties": 0,
+      "pf": 1351.66,
+      "opps": [
+        "10",
+        "7",
+        "3",
+        "1",
+        "12",
+        "4",
+        "11",
+        "2",
+        "5",
+        "8",
+        "9",
+        "10"
+      ],
+      "left_opps": [
+        "7",
+        "3"
+      ],
+      "pos_pts": {
+        "QB": 266.08,
+        "RB": 531.18,
+        "WR": 278.4,
+        "TE": 86.0,
+        "K": 119.0,
+        "DEF": 71.0
+      },
+      "odds": {
+        "playoffs": 53.7,
+        "bye": 0.0,
+        "semis": 24.07,
+        "final": 10.97,
+        "champ": 4.92,
+        "settled": false
+      },
+      "scores": [
+        135.8,
+        112.38,
+        120.38,
+        97.32,
+        119.36,
+        109.06,
+        79.52,
+        140.9,
+        92.76,
+        113.86,
+        132.1,
+        98.22
+      ],
+      "streak": "L1",
+      "top": [
+        {
+          "name": "Brock Purdy",
+          "pos": "QB",
+          "rank": "QB5",
+          "pts": 230.16
+        },
+        {
+          "name": "Derrick Henry",
+          "pos": "RB",
+          "rank": "RB10",
+          "pts": 178.98
+        },
+        {
+          "name": "Cam Skattebo",
+          "pos": "RB",
+          "rank": "RB26",
+          "pts": 101.7
+        }
+      ],
+      "top_week": [
+        {
+          "name": "D'Andre Swift",
+          "pos": "RB",
+          "rank": "RB8",
+          "pts": 25.7
+        },
+        {
+          "name": "Baker Mayfield",
+          "pos": "QB",
+          "rank": "QB12",
+          "pts": 16.92
+        },
+        {
+          "name": "Tyler Bass",
+          "pos": "K",
+          "rank": "K8",
+          "pts": 11.0
+        }
+      ]
+    },
+    "7": {
+      "name": "yrkpapi",
+      "manager": "yrkpapi",
+      "owner": "873130597315481600",
+      "avatar": "https://sleepercdn.com/avatars/thumbs/8eb8f8bf999945d523f2c4033f70473e",
+      "wins": 6,
+      "losses": 18,
+      "ties": 0,
+      "pf": 1175.02,
+      "opps": [
+        "12",
+        "6",
+        "11",
+        "2",
+        "5",
+        "8",
+        "9",
+        "10",
+        "4",
+        "3",
+        "1",
+        "12"
+      ],
+      "left_opps": [
+        "6",
+        "11"
+      ],
+      "pos_pts": {
+        "QB": 181.92,
+        "RB": 222.3,
+        "WR": 451.3,
+        "TE": 136.5,
+        "K": 109.0,
+        "DEF": 74.0
+      },
+      "odds": {
+        "playoffs": 0.0,
+        "bye": 0.0,
+        "semis": 0.0,
+        "final": 0.0,
+        "champ": 0.0,
+        "settled": false
+      },
+      "scores": [
+        106.16,
+        79.18,
+        82.44,
+        76.56,
+        128.62,
+        91.42,
+        101.6,
+        85.58,
+        86.44,
+        154.28,
+        97.2,
+        85.54
+      ],
+      "streak": "L2",
+      "top": [
+        {
+          "name": "George Pickens",
+          "pos": "WR",
+          "rank": "WR7",
+          "pts": 152.3
+        },
+        {
+          "name": "Isaiah Likely",
+          "pos": "TE",
+          "rank": "TE2",
+          "pts": 136.5
+        },
+        {
+          "name": "Parker Washington",
+          "pos": "WR",
+          "rank": "WR12",
+          "pts": 134.1
+        }
+      ],
+      "top_week": [
+        {
+          "name": "Ollie Gordon II",
+          "pos": "RB",
+          "rank": "RB17",
+          "pts": 14.8
+        },
+        {
+          "name": "Adonai Mitchell",
+          "pos": "WR",
+          "rank": "WR16",
+          "pts": 14.0
+        },
+        {
+          "name": "Carolina Panthers D/ST",
+          "pos": "DEF",
+          "rank": "DEF7",
+          "pts": 13.0
+        }
+      ]
+    },
+    "8": {
+      "name": "I’m Whipped by Bezos",
+      "manager": "roheezy",
+      "owner": "470927114183372800",
+      "avatar": "https://sleepercdn.com/uploads/1e1f1094e8d4b98b25130a8d3c0cf063.jpg",
+      "wins": 13,
+      "losses": 11,
+      "ties": 0,
+      "pf": 1374.7,
+      "opps": [
+        "2",
+        "5",
+        "4",
+        "9",
+        "10",
+        "7",
+        "3",
+        "1",
+        "12",
+        "6",
+        "11",
+        "2"
+      ],
+      "left_opps": [
+        "5",
+        "4"
+      ],
+      "pos_pts": {
+        "QB": 270.3,
+        "RB": 356.0,
+        "WR": 447.6,
+        "TE": 97.8,
+        "K": 80.0,
+        "DEF": 123.0
+      },
+      "odds": {
+        "playoffs": 76.8,
+        "bye": 0.0,
+        "semis": 34.17,
+        "final": 15.18,
+        "champ": 7.17,
+        "settled": false
+      },
+      "scores": [
+        93.9,
+        129.66,
+        106.34,
+        133.2,
+        85.04,
+        88.72,
+        141.08,
+        148.1,
+        109.1,
+        123.82,
+        109.0,
+        106.74
+      ],
+      "streak": "L1",
+      "top": [
+        {
+          "name": "Dak Prescott",
+          "pos": "QB",
+          "rank": "QB2",
+          "pts": 270.3
+        },
+        {
+          "name": "CeeDee Lamb",
+          "pos": "WR",
+          "rank": "WR2",
+          "pts": 225.1
+        },
+        {
+          "name": "Tony Pollard",
+          "pos": "RB",
+          "rank": "RB14",
+          "pts": 145.1
+        }
+      ],
+      "top_week": [
+        {
+          "name": "Dak Prescott",
+          "pos": "QB",
+          "rank": "QB2",
+          "pts": 26.54
+        },
+        {
+          "name": "CeeDee Lamb",
+          "pos": "WR",
+          "rank": "WR9",
+          "pts": 16.9
+        },
+        {
+          "name": "San Francisco 49ers D/ST",
+          "pos": "DEF",
+          "rank": "DEF4",
+          "pts": 14.0
+        }
+      ]
+    },
+    "9": {
+      "name": "superdiddy",
+      "manager": "jallerbo",
+      "owner": "1084605692373233664",
+      "avatar": "https://sleepercdn.com/uploads/28eaf95bfad304e192a80ab2ec56cd93.jpg",
+      "wins": 9,
+      "losses": 15,
+      "ties": 0,
+      "pf": 1290.58,
+      "opps": [
+        "11",
+        "2",
+        "5",
+        "8",
+        "4",
+        "10",
+        "7",
+        "3",
+        "1",
+        "12",
+        "6",
+        "11"
+      ],
+      "left_opps": [
+        "2",
+        "5"
+      ],
+      "pos_pts": {
+        "QB": 209.88,
+        "RB": 327.0,
+        "WR": 434.9,
+        "TE": 96.8,
+        "K": 132.0,
+        "DEF": 90.0
+      },
+      "odds": {
+        "playoffs": 0.7,
+        "bye": 0.0,
+        "semis": 0.4,
+        "final": 0.17,
+        "champ": 0.1,
+        "settled": false
+      },
+      "scores": [
+        142.2,
+        70.1,
+        82.78,
+        129.12,
+        93.3,
+        95.14,
+        114.16,
+        92.12,
+        137.78,
+        76.38,
+        107.88,
+        149.62
+      ],
+      "streak": "W1",
+      "top": [
+        {
+          "name": "Javonte Williams",
+          "pos": "RB",
+          "rank": "RB4",
+          "pts": 209.2
+        },
+        {
+          "name": "Zay Flowers",
+          "pos": "WR",
+          "rank": "WR10",
+          "pts": 146.3
+        },
+        {
+          "name": "Ka'imi Fairbairn",
+          "pos": "K",
+          "rank": "K4",
+          "pts": 122.0
+        }
+      ],
+      "top_week": [
+        {
+          "name": "Javonte Williams",
+          "pos": "RB",
+          "rank": "RB4",
+          "pts": 31.8
+        },
+        {
+          "name": "Zay Flowers",
+          "pos": "WR",
+          "rank": "WR6",
+          "pts": 19.5
+        },
+        {
+          "name": "Carnell Tate",
+          "pos": "WR",
+          "rank": "WR8",
+          "pts": 18.1
+        }
+      ]
+    },
+    "10": {
+      "name": "Justin Beer Loyalist",
+      "manager": "ZebroGodilla",
+      "owner": "1132924651295956992",
+      "avatar": "https://sleepercdn.com/uploads/32e5bca00b344db9258f8bfad8877bb0.jpg",
+      "wins": 18,
+      "losses": 6,
+      "ties": 0,
+      "pf": 1456.04,
+      "opps": [
+        "6",
+        "11",
+        "2",
+        "5",
+        "8",
+        "9",
+        "4",
+        "7",
+        "3",
+        "1",
+        "12",
+        "6"
+      ],
+      "left_opps": [
+        "11",
+        "2"
+      ],
+      "pos_pts": {
+        "QB": 214.18,
+        "RB": 581.3,
+        "WR": 310.66,
+        "TE": 170.9,
+        "K": 84.0,
+        "DEF": 95.0
+      },
+      "odds": {
+        "playoffs": 100.0,
+        "bye": 52.98,
+        "semis": 75.95,
+        "final": 36.27,
+        "champ": 17.02,
+        "settled": false
+      },
+      "scores": [
+        138.06,
+        113.92,
+        127.7,
+        147.34,
+        141.64,
+        112.0,
+        117.32,
+        103.18,
+        80.16,
+        143.28,
+        100.64,
+        130.8
+      ],
+      "streak": "W1",
+      "top": [
+        {
+          "name": "Jahmyr Gibbs",
+          "pos": "RB",
+          "rank": "RB1",
+          "pts": 304.4
+        },
+        {
+          "name": "Trey McBride",
+          "pos": "TE",
+          "rank": "TE1",
+          "pts": 158.5
+        },
+        {
+          "name": "Caleb Williams",
+          "pos": "QB",
+          "rank": "QB20",
+          "pts": 155.98
+        }
+      ],
+      "top_week": [
+        {
+          "name": "Jahmyr Gibbs",
+          "pos": "RB",
+          "rank": "RB1",
+          "pts": 45.7
+        },
+        {
+          "name": "Caleb Williams",
+          "pos": "QB",
+          "rank": "QB3",
+          "pts": 25.3
+        },
+        {
+          "name": "Trey McBride",
+          "pos": "TE",
+          "rank": "TE3",
+          "pts": 15.7
+        }
+      ]
+    },
+    "11": {
+      "name": "NShah19",
+      "manager": "NShah19",
+      "owner": "536026305198518272",
+      "avatar": "https://sleepercdn.com/avatars/thumbs/4fb394f49d806fbad75dd79ecc68f525",
+      "wins": 11,
+      "losses": 13,
+      "ties": 0,
+      "pf": 1411.16,
+      "opps": [
+        "9",
+        "10",
+        "7",
+        "3",
+        "1",
+        "12",
+        "6",
+        "4",
+        "2",
+        "5",
+        "8",
+        "9"
+      ],
+      "left_opps": [
+        "10",
+        "7"
+      ],
+      "pos_pts": {
+        "QB": 200.86,
+        "RB": 503.3,
+        "WR": 430.2,
+        "TE": 86.8,
+        "K": 92.0,
+        "DEF": 98.0
+      },
+      "odds": {
+        "playoffs": 38.52,
+        "bye": 0.0,
+        "semis": 19.68,
+        "final": 9.72,
+        "champ": 4.85,
+        "settled": false
+      },
+      "scores": [
+        110.66,
+        110.3,
+        121.54,
+        114.78,
+        127.74,
+        102.42,
+        124.02,
+        101.2,
+        106.7,
+        164.22,
+        96.16,
+        131.42
+      ],
+      "streak": "L2",
+      "top": [
+        {
+          "name": "Ja'Marr Chase",
+          "pos": "WR",
+          "rank": "WR5",
+          "pts": 169.4
+        },
+        {
+          "name": "Bhayshul Tuten",
+          "pos": "RB",
+          "rank": "RB15",
+          "pts": 145.3
+        },
+        {
+          "name": "Kyren Williams",
+          "pos": "RB",
+          "rank": "RB13",
+          "pts": 145.3
+        }
+      ],
+      "top_week": [
+        {
+          "name": "Rhamondre Stevenson",
+          "pos": "RB",
+          "rank": "RB3",
+          "pts": 40.0
+        },
+        {
+          "name": "Emmett Johnson",
+          "pos": "RB",
+          "rank": "RB13",
+          "pts": 17.6
+        },
+        {
+          "name": "Jared Goff",
+          "pos": "QB",
+          "rank": "QB13",
+          "pts": 16.82
+        }
+      ]
+    },
+    "12": {
+      "name": "In another life puka ",
+      "manager": "Shivxn",
+      "owner": "1392294069287256064",
+      "avatar": "https://sleepercdn.com/avatars/thumbs/d55d1f7075eda01948318de4af616075",
+      "wins": 17,
+      "losses": 7,
+      "ties": 0,
+      "pf": 1545.94,
+      "opps": [
+        "7",
+        "3",
+        "1",
+        "4",
+        "6",
+        "11",
+        "2",
+        "5",
+        "8",
+        "9",
+        "10",
+        "7"
+      ],
+      "left_opps": [
+        "3",
+        "1"
+      ],
+      "pos_pts": {
+        "QB": 235.24,
+        "RB": 451.9,
+        "WR": 581.4,
+        "TE": 92.4,
+        "K": 95.0,
+        "DEF": 90.0
+      },
+      "odds": {
+        "playoffs": 100.0,
+        "bye": 48.48,
+        "semis": 77.35,
+        "final": 43.3,
+        "champ": 21.5,
+        "settled": false
+      },
+      "scores": [
+        159.46,
+        108.84,
+        107.38,
+        124.98,
+        179.76,
+        126.0,
+        99.22,
+        114.48,
+        172.96,
+        108.96,
+        121.66,
+        122.24
+      ],
+      "streak": "W5",
+      "top": [
+        {
+          "name": "Bucky Irving",
+          "pos": "RB",
+          "rank": "RB7",
+          "pts": 194.3
+        },
+        {
+          "name": "Kenneth Walker III",
+          "pos": "RB",
+          "rank": "RB9",
+          "pts": 183.4
+        },
+        {
+          "name": "Chris Olave",
+          "pos": "WR",
+          "rank": "WR9",
+          "pts": 149.0
+        }
+      ],
+      "top_week": [
+        {
+          "name": "Bucky Irving",
+          "pos": "RB",
+          "rank": "RB6",
+          "pts": 28.7
+        },
+        {
+          "name": "C.J. Stroud",
+          "pos": "QB",
+          "rank": "QB4",
+          "pts": 24.54
+        },
+        {
+          "name": "Chris Olave",
+          "pos": "WR",
+          "rank": "WR12",
+          "pts": 16.4
+        }
+      ]
+    }
+  },
+  "matchups": [
+    {
+      "a": "1",
+      "a_pts": 108.04,
+      "b": "3",
+      "b_pts": 113.86
+    },
+    {
+      "a": "2",
+      "a_pts": 129.96,
+      "b": "8",
+      "b_pts": 106.74
+    },
+    {
+      "a": "4",
+      "a_pts": 73.26,
+      "b": "5",
+      "b_pts": 139.82
+    },
+    {
+      "a": "6",
+      "a_pts": 98.22,
+      "b": "10",
+      "b_pts": 130.8
+    },
+    {
+      "a": "7",
+      "a_pts": 85.54,
+      "b": "12",
+      "b_pts": 122.24
+    },
+    {
+      "a": "9",
+      "a_pts": 149.62,
+      "b": "11",
+      "b_pts": 131.42
+    }
+  ]
+}
