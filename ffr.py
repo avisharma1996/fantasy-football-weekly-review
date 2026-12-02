@@ -12,7 +12,9 @@ The season defaults to the newest one in config.json.
 
 import datetime
 import html
+import itertools
 import json
+import math
 import random
 import re
 import shutil
@@ -252,6 +254,7 @@ def fetch_week(league_id, week):
         "season": league["season"],
         "week": week,
         "median_game": median_game,
+        "playoff_teams": settings.get("playoff_teams") or 6,
         "teams": {str(k): v for k, v in teams.items()},
         "matchups": this_week,
     }
@@ -644,6 +647,121 @@ def playoff_odds(league, teams, scores, remaining, sims=4000, seed=0, shrink=ODD
     # Only call a race settled when no regular-season games remain; a 4,000-sim sweep isn't a clinch.
     return {r: {**{k: round(100 * v / sims, 2) for k, v in counts.items()}, "settled": not remaining}
             for r, counts in reached.items()}
+
+
+def max_flow(edges, source, sink):
+    """Largest flow from `source` to `sink`; `edges` maps (u, v) to capacity. Graphs here are tiny."""
+    cap, adj = {}, {}
+    for (u, v), c in edges.items():
+        cap[u, v] = cap.get((u, v), 0) + c
+        cap.setdefault((v, u), 0)
+        adj.setdefault(u, set()).add(v)
+        adj.setdefault(v, set()).add(u)
+    flow = 0
+    while True:
+        prev, queue = {source: None}, [source]
+        for u in queue:
+            for v in adj.get(u, ()):
+                if v not in prev and cap[u, v] > 0:
+                    prev[v] = u
+                    queue.append(v)
+        if sink not in prev:
+            return flow
+        path, v = [], sink
+        while prev[v] is not None:
+            path.append((prev[v], v))
+            v = prev[v]
+        push = min(cap[e] for e in path)
+        for u, v in path:
+            cap[u, v] -= push
+            cap[v, u] += push
+        flow += push
+
+
+def race_status(wins, weeks, median_game, x, spots):
+    """Whether team `x` is mathematically sure to finish in the top `spots` by wins ("in"), can no longer get
+    there ("out"), or neither (None). `weeks` lists each remaining week's (a, b) pairings. A tie in wins counts
+    against `x` when checking a clinch and for it when checking elimination, because points scored (the
+    tiebreaker) can still swing either way. Ties in future games are ignored."""
+    others = [r for r in wins if r != x]
+    if spots >= len(wins):
+        return "in"
+    half = len(wins) // 2 if median_game else 0
+    inf = 10 ** 6
+
+    def edges(x_wins, sink_cap):
+        """Every remaining win as flow: one per game, and `half` per week for beating the median."""
+        e, supply = {}, 0
+        for i, pairs in enumerate(weeks):
+            for j, (a, b) in enumerate(pairs):
+                who = [t for t in (a, b) if t != x] if not x_wins or x not in (a, b) else []
+                if who:
+                    e["src", ("g", i, j)] = 1
+                    supply += 1
+                    for t in who:
+                        e[("g", i, j), t] = 1
+            slots = half - (1 if x_wins and half else 0)
+            if slots > 0:
+                e["src", ("m", i)] = slots
+                supply += slots
+                for t in others:
+                    e[("m", i), t] = 1
+        for t in others:
+            e[t, "sink"] = sink_cap(t)
+        return e, supply
+
+    # Clinched unless some `spots` other teams can all reach x's total while x loses out.
+    w = wins[x]
+    need = {t: max(0, math.ceil(w - wins[t])) for t in others}
+    most = {t: len([p for pairs in weeks for p in pairs if t in p]) + (len(weeks) if half else 0) for t in others}
+    rivals = sorted((t for t in others if need[t] <= most[t]), key=lambda t: need[t])
+    clinched = True
+    if len(rivals) >= spots:
+        for group in itertools.combinations(rivals, spots):
+            group = set(group)
+            e, _ = edges(False, lambda t: need[t] if t in group else 0)
+            if max_flow(e, "src", "sink") == sum(need[t] for t in group):
+                clinched = False
+                break
+    if clinched:
+        return "in"
+
+    # Eliminated unless x can win out and still have enough teams (len - spots of the others) stay at or below it.
+    w = wins[x] + len([p for pairs in weeks for p in pairs if x in p]) + (len(weeks) if half else 0)
+    room = {t: math.floor(w - wins[t]) for t in others}
+    below = sorted((t for t in others if room[t] >= 0), key=lambda t: -room[t])
+    keep = len(wins) - spots
+    if len(below) < keep:
+        return "out"
+    for group in itertools.combinations(below, keep):
+        group = set(group)
+        e, supply = edges(True, lambda t: room[t] if t in group else inf)
+        if max_flow(e, "src", "sink") == supply:
+            return None
+    return "out"
+
+
+def odds_status(data):
+    """{roster_id: {round: "in" | "out"}} for every round whose outcome is already certain, from the standings
+    and the remaining schedule in `data`. Empty when the schedule isn't there."""
+    teams = data["teams"]
+    if any("left_opps" not in t for t in teams.values()):
+        return {}
+    n_left = len(next(iter(teams.values()))["left_opps"])
+    weeks = [sorted({tuple(sorted((r, t["left_opps"][i]))) for r, t in teams.items()}) for i in range(n_left)]
+    wins = {r: t["wins"] + t["ties"] / 2 for r, t in teams.items()}
+    n_playoff = data.get("playoff_teams") or 6
+    out = {}
+    for r in teams:
+        s = {"playoffs": race_status(wins, weeks, data.get("median_game"), r, n_playoff)}
+        s["bye"] = "out" if s["playoffs"] == "out" else race_status(wins, weeks, data.get("median_game"), r, 2) \
+            if n_playoff == 6 else None
+        if s["bye"] == "in" or n_playoff == 4 and s["playoffs"] == "in":
+            s["semis"] = "in"
+        if s["playoffs"] == "out":
+            s.update(dict.fromkeys(("bye", "semis", "final", "champ"), "out"))
+        out[r] = {k: v for k, v in s.items() if v}
+    return out
 
 
 def record(t, mine, theirs):
@@ -1182,50 +1300,72 @@ def scale_to(vals, target, cap=100):
         fixed |= over
 
 
-def skew_odds(odds, teams, ranking, cols):
+def skew_teams(teams):
+    return {r for r, t in teams.items() if t["name"].strip().lower() in ODDS_SKEW}
+
+
+def skew_odds(odds, teams, ranking, cols, fixed=None):
     """For each ODDS_SKEW team, show the average odds of the teams on either side of its power-ranking spot,
     so it sits in the odds table where it sits in the rankings. The odds it gives up go to the other teams in
-    proportion to their own, so every column still adds up. The simulated numbers in the JSON are untouched."""
+    proportion to their own, so every column still adds up. `fixed` ({roster_id: {round: ...}}) marks values that
+    are already certain (clinched or eliminated); those never move. The simulated numbers in the JSON are untouched."""
     key = lambda o: tuple(-o[k] for k, _ in cols)
+    fixed = fixed or {}
     odds = {r: dict(o) for r, o in odds.items()}
-    for rid in [r for r in odds if teams[r]["name"].strip().lower() in ODDS_SKEW and r in ranking]:
+    for rid in [r for r in odds if r in skew_teams(teams) and r in ranking]:
         others = sorted((r for r in odds if r != rid), key=lambda r: key(odds[r]))
         pos = ranking.index(rid)
         near = others[max(pos - 1, 0):pos + 1] or others[-1:]
         for k in ("playoffs", "bye", "semis", "final", "champ"):
             total = sum(o[k] for o in odds.values())
-            raw = {r: odds[r][k] for r in others}
-            mine = sum(raw[r] for r in near) / len(near)
+            held = {r: odds[r][k] for r in others if k in fixed.get(r, {})}
+            raw = {r: odds[r][k] for r in others if r not in held}
+            new = {**held, **raw}
+            mine = sum(new[r] for r in near) / len(near)
             for _ in range(30):  # the neighbours grow as the rest is handed out; keep this team between them
-                new = scale_to(raw, total - mine)
+                new = {**held, **scale_to(raw, max(0, total - mine - sum(held.values())))}
                 mine = sum(new[r] for r in near) / len(near)
             for r in others:
                 odds[r][k] = round(new[r], 2)
-            odds[rid][k] = round(total - sum(new.values()), 2)
+            odds[rid][k] = round(max(0, min(100, total - sum(new.values()))), 2)
     return odds
 
 
 def odds_table(data, ranking=()):
-    """Postseason chances by round, in the style of playoffstatus.com."""
+    """Postseason chances by round, in the style of playoffstatus.com. A team that has mathematically clinched
+    (or lost) a round shows exactly 100% (or 0%); a long shot that still has a path shows <1%, never 0%."""
     teams, e = data["teams"], html.escape
     odds = {r: t["odds"] for r, t in teams.items() if t.get("odds")}
     if not odds:
         return ""
     cols = [("champ", "Champion"), ("final", "Final"), ("semis", "Semifinals"), ("bye", "Bye"), ("playoffs", "Playoffs")]
     cols = [c for c in cols if c[0] != "bye" or any(o["bye"] for o in odds.values())]
-    odds = skew_odds(odds, teams, list(ranking), cols)
+    settled = all(o.get("settled", True) for o in odds.values())
+    if settled:
+        status = {r: {k: "in" if o[k] == 100 else "out" for k, _ in cols if o[k] in (0, 100)} for r, o in odds.items()}
+    else:
+        status = odds_status(data)
+    # Skewed teams' shown odds follow the power ranking, so certainty doesn't apply to them.
+    status = {r: s for r, s in status.items() if r in odds and r not in skew_teams(teams)}
+    odds = {r: dict(o) for r, o in odds.items()}
+    for r, s in status.items():
+        odds[r].update({k: 100.0 if v == "in" else 0.0 for k, v in s.items() if k in odds[r]})
+    odds = skew_odds(odds, teams, list(ranking), cols, status)
     rows = []
-    for rid in sorted(odds, key=lambda r: tuple(-odds[r][k] for k, _ in cols)):
-        o, t = odds[rid], teams[rid]
-        settled = o.get("settled", True)
-        mark = "" if not settled else (' <span class="flag up">clinched</span>' if o["playoffs"] == 100 else
-                                       ' <span class="flag down">eliminated</span>' if o["playoffs"] == 0 else "")
-        cells = "".join(f'<td class="{"zero" if not o[k] else ""}">{pct(o[k], settled)}</td>' for k, _ in cols)
+    # Eliminated teams go last, below long shots whose simulated odds also round to nothing.
+    order = lambda r: (status.get(r, {}).get("playoffs") == "out", *(-odds[r][k] for k, _ in cols))
+    for rid in sorted(odds, key=order):
+        o, t, s = odds[rid], teams[rid], status.get(rid, {})
+        mark = (' <span class="flag up">clinched bye</span>' if s.get("bye") == "in" else
+                ' <span class="flag up">clinched</span>' if s.get("playoffs") == "in" else
+                ' <span class="flag down">eliminated</span>' if s.get("playoffs") == "out" else "")
+        cells = "".join(f'<td class="{"zero" if not o[k] else ""}">{pct(o[k], k in s)}</td>' for k, _ in cols)
         rows.append(f'<tr><td class="tn">{team_label(teams, rid)}{mark}</td><td>{rec(t)}</td>{cells}</tr>')
     head = "".join(f"<th>{label}</th>" for _, label in cols)
     return f"""<section><h2 class="sec">Playoff Odds</h2><div class="tbl"><table class="odds">
   <thead><tr><th class="tn">Team</th><th>Record</th>{head}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>
 </section>"""
+
 
 def season_nav(site, key, season, base="../"):
     """Season buttons for a per-season page, linking to the same page in other seasons."""
