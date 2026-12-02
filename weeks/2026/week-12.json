@@ -4,6 +4,7 @@
   "season": "2026",
   "week": 12,
   "median_game": true,
+  "playoff_teams": 6,
   "teams": {
     "1": {
       "name": "Baltimore Avians",

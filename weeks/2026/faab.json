@@ -3274,6 +3274,133 @@
    "name": "Brian Thomas Jr.",
    "pos": "WR",
    "outbid": []
+  },
+  {
+   "week": 13,
+   "player": "13322",
+   "roster": "9",
+   "bid": 16,
+   "at": 1796199335275,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Sam Roush",
+   "pos": "TE",
+   "outbid": []
+  },
+  {
+   "week": 13,
+   "player": "11557",
+   "roster": "3",
+   "bid": 15,
+   "at": 1796199335275,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Joe Milton",
+   "pos": "QB",
+   "outbid": [
+    {
+     "roster": "1",
+     "bid": 0
+    }
+   ]
+  },
+  {
+   "week": 13,
+   "player": "13285",
+   "roster": "1",
+   "bid": 14,
+   "at": 1796199335275,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Malachi Fields",
+   "pos": "WR",
+   "outbid": [
+    {
+     "roster": "6",
+     "bid": 5
+    }
+   ]
+  },
+  {
+   "week": 13,
+   "player": "11577",
+   "roster": "6",
+   "bid": 4,
+   "at": 1796199335275,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Will Shipley",
+   "pos": "RB",
+   "outbid": [
+    {
+     "roster": "6",
+     "bid": 4
+    }
+   ]
+  },
+  {
+   "week": 13,
+   "player": "GB",
+   "roster": "12",
+   "bid": 0,
+   "at": 1796199335275,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Green Bay Packers D/ST",
+   "pos": "DEF",
+   "outbid": []
+  },
+  {
+   "week": 13,
+   "player": "12509",
+   "roster": "1",
+   "bid": 0,
+   "at": 1796199335275,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Tre' Harris",
+   "pos": "WR",
+   "outbid": []
+  },
+  {
+   "week": 13,
+   "player": "6783",
+   "roster": "1",
+   "bid": 0,
+   "at": 1796199335275,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Jerry Jeudy",
+   "pos": "WR",
+   "outbid": []
+  },
+  {
+   "week": 13,
+   "player": "6819",
+   "roster": "9",
+   "bid": 0,
+   "at": 1796199335275,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Michael Pittman Jr.",
+   "pos": "WR",
+   "outbid": []
   }
  ],
  "trades": [
