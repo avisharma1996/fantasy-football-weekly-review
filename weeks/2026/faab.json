@@ -3401,6 +3401,34 @@
    "name": "Michael Pittman Jr.",
    "pos": "WR",
    "outbid": []
+  },
+  {
+   "week": 13,
+   "player": "9225",
+   "roster": "6",
+   "bid": 0,
+   "at": 1796285129790,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Tank Bigsby",
+   "pos": "RB",
+   "outbid": []
+  },
+  {
+   "week": 13,
+   "player": "7553",
+   "roster": "5",
+   "bid": 0,
+   "at": 1796285129790,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Kyle Pitts Sr.",
+   "pos": "TE",
+   "outbid": []
   }
  ],
  "trades": [
