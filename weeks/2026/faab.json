@@ -3429,6 +3429,53 @@
    "name": "Kyle Pitts Sr.",
    "pos": "TE",
    "outbid": []
+  },
+  {
+   "week": 13,
+   "player": "9506",
+   "roster": "6",
+   "bid": 0,
+   "at": 1796371480368,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Sean Tucker",
+   "pos": "RB",
+   "outbid": []
+  },
+  {
+   "week": 13,
+   "player": "PHI",
+   "roster": "5",
+   "bid": 0,
+   "at": 1796371480368,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Philadelphia Eagles D/ST",
+   "pos": "DEF",
+   "outbid": []
+  },
+  {
+   "week": 13,
+   "player": "4039",
+   "roster": "10",
+   "bid": 0,
+   "at": 1796371480368,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Cooper Kupp",
+   "pos": "WR",
+   "outbid": [
+    {
+     "roster": "1",
+     "bid": 0
+    }
+   ]
   }
  ],
  "trades": [
