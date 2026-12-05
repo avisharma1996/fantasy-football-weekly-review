@@ -3476,6 +3476,20 @@
      "bid": 0
     }
    ]
+  },
+  {
+   "week": 13,
+   "player": "13968",
+   "roster": "5",
+   "bid": 0,
+   "at": 1796457885274,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Drew Stevens",
+   "pos": "K",
+   "outbid": []
   }
  ],
  "trades": [
