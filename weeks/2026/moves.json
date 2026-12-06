@@ -8,9 +8,9 @@
   },
   "7": {
    "waiver": 15,
-   "drops": 18,
+   "drops": 19,
    "trades": 3,
-   "free_agent": 3
+   "free_agent": 4
   },
   "8": {
    "waiver": 10,
@@ -47,19 +47,19 @@
    "trades": 1
   },
   "11": {
-   "free_agent": 3,
-   "drops": 22,
+   "free_agent": 5,
+   "drops": 24,
    "waiver": 20
   },
   "3": {
    "waiver": 10,
-   "drops": 17,
-   "free_agent": 8
+   "drops": 18,
+   "free_agent": 9
   },
   "12": {
    "waiver": 16,
-   "drops": 17,
-   "free_agent": 2,
+   "drops": 18,
+   "free_agent": 3,
    "trades": 1
   },
   "4": {
@@ -163,12 +163,12 @@
    "adds": 3
   },
   {
-   "name": "Buffalo Bills D/ST",
-   "pos": "DEF",
+   "name": "Sam Darnold",
+   "pos": "QB",
    "teams": [
-    "11",
-    "12",
-    "1"
+    "9",
+    "8",
+    "7"
    ],
    "adds": 3
   }
