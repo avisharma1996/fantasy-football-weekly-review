@@ -1,0 +1,70 @@
+// Lines starting with // are notes for you and won't show on the page.
+// Reorder the team lines into your ranking. The numbers don't matter; order does.
+// Anything you type under a team shows as its blurb (optional). **bold** and *italic* work.
+// Pictures: save the file in the media folder (a team subfolder is fine), then write ![](file-name.png) on its own line.
+// Videos play silently on a loop; write ![sound](clip.mp4) instead for a video with audio and a play button.
+// Starting order is last week's ranking.
+
+TITLE: Week 13 Power Rankings
+// Optional intro: type it here, above the first team.
+
+
+1. Karans Sportsbook
+// 22-4, 1632.20 PF, streak L1 | Chuba Hubbard (RB3) 244.5, Tee Higgins (WR7) 156.2, George Kittle (TE3) 146.2
+// this week: Christian McCaffrey (RB3) 22.3, Bryce Young (QB12) 20.2, George Kittle (TE3) 13.3
+
+
+2. In another life puka 
+// 17-9, 1627.74 PF, streak L1 | Bucky Irving (RB6) 213.6, Kenneth Walker III (RB8) 183.4, Matthew Golden (WR6) 161.4
+// this week: Matthew Golden (WR7) 22.6, Bucky Irving (RB6) 19.3, Jordan Mason (RB16) 11.5
+
+
+3. Justin Beer Loyalist
+// 20-6, 1590.50 PF, streak W2 | Jahmyr Gibbs (RB1) 325.4, Caleb Williams (QB16) 177.1, Trey McBride (TE1) 170.4
+// this week: Caleb Williams (QB10) 21.2, Jahmyr Gibbs (RB5) 21.0, Chad Ryland (K3) 16.0
+
+
+4. I’m Whipped by Bezos
+// 15-11, 1480.02 PF, streak W1 | Dak Prescott (QB2) 280.1, CeeDee Lamb (WR2) 243.5, Tony Pollard (RB13) 156.3
+// this week: Keenan Allen (WR9) 19.4, CeeDee Lamb (WR11) 18.4, Tony Pollard (RB19) 11.2
+
+
+5. 6 7
+// 13-13, 1450.68 PF, streak W1 | Brock Purdy (QB4) 259.5, Derrick Henry (RB11) 179.0, Cam Skattebo (RB28) 101.7
+// this week: Brock Purdy (QB1) 29.3, Tetairoa McMillan (WR8) 19.9, Tampa Bay Buccaneers D/ST (DEF6) 10.0
+
+
+6. Amver Alert🚨
+// 11-15, 1489.28 PF, streak L1 | Josh Allen (QB3) 266.4, Amon-Ra St. Brown (WR5) 190.3, Ashton Jeanty (RB12) 164.4
+// this week: Josh Allen (QB4) 22.7, Philadelphia Eagles D/ST (DEF1) 15.0, DeVonta Smith (WR17) 14.0
+
+
+7. NShah19
+// 12-14, 1526.78 PF, streak L3 | Ja'Marr Chase (WR3) 192.6, Rhamondre Stevenson (RB15) 154.3, Drake London (WR13) 146.1
+// this week: Ja'Marr Chase (WR6) 23.2, Drake London (WR10) 18.8, Khalil Shakir (WR13) 17.5
+
+
+8. Ankitty
+// 11-15, 1366.78 PF, streak W3 | Jaxon Smith-Njigba (WR1) 251.2, Rome Odunze (WR17) 130.4, Brock Bowers (TE4) 124.8
+// this week: Rome Odunze (WR4) 27.4, Jonah Coleman (RB9) 15.8, Travis Etienne Jr. (RB13) 12.9
+
+
+9. superdiddy
+// 11-15, 1422.94 PF, streak W2 | Javonte Williams (RB5) 215.3, Justin Jefferson (WR11) 147.6, Zay Flowers (WR12) 146.3
+// this week: Justin Jefferson (WR1) 34.4, Carnell Tate (WR2) 27.7, Jordan Love (QB3) 24.8
+
+
+10. Baltimore Avians
+// 14-12, 1593.48 PF, streak W1 | Joe Burrow (QB1) 288.6, Bijan Robinson (RB4) 217.7, Jaylen Warren (RB16) 154.1
+// this week: Zach Charbonnet (RB1) 25.5, James Cook III (RB12) 13.3, Bijan Robinson (RB14) 12.2
+
+
+11. yrkpapi
+// 6-20, 1260.50 PF, streak L3 | George Pickens (WR8) 156.1, Isaiah Likely (TE2) 151.7, Parker Washington (WR16) 134.1
+// this week: Saquon Barkley (RB2) 23.3, KC Concepcion Jr. (WR15) 15.9, Isaiah Likely (TE2) 15.2
+
+
+12. Braelon Allen
+// 4-22, 1121.74 PF, streak L8 | Patrick Mahomes (QB8) 228.7, Jonathan Taylor (RB9) 188.0, Christian Watson (WR4) 157.6
+// this week: Patrick Mahomes (QB16) 15.2, Jason Myers (K7) 12.0, Rashee Rice (WR39) 7.2
+
