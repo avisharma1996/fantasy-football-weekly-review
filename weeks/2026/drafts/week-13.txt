@@ -32,6 +32,19 @@ Clinched playoffs will either be the 3 or 4 seed
 // this week: Keenan Allen (WR9) 19.4, CeeDee Lamb (WR11) 18.4, Tony Pollard (RB19) 11.2
 Clinched playoffs but can still drop as low as the 6th seed
 
+3rd seed:
+-They have to go 2-0 while In another life puka goes 0-2, and outscore In another life puka by 148+ to win the points tiebreak.
+
+4th seed:
+-2-0 guarantees at least the 4th seed.
+-1-1 gets it unless Baltimore Avians go 2-0. Even then, outscoring Baltimore Avians by 114+ keeps it.
+-0-2 still gets it if Baltimore Avians also go 0-2 and as long as 6 7 doesn't pass them.
+
+5th seed: If one of these happens:
+-They go 1-1 and Baltimore Avians go 2-0.
+-They go 0-2 and either Baltimore Avians go 1-1 or better, or 6 7 goes 2-0 and outscores them by 29+.
+-6th seed: If they go 0-2, Baltimore Avians go 1-1 or better, and 6 7 goes 2-0 and outscores them by 29+.
+
 
 5. 6 7
 // 13-13, 1450.68 PF, streak W1 | Brock Purdy (QB4) 259.5, Derrick Henry (RB11) 179.0, Cam Skattebo (RB28) 101.7
