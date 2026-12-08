@@ -43,18 +43,15 @@ Still in the hunt and controls their own fate.
 - 0-2 puts them in a tricky position as they'd need NShah19 to go 0-2 as well plus win the points tiebreaks over Amver, superdiddy and Ankitty.
 
 
-6. Ankitty
-// 11-15, 1366.78 PF, streak W3 | Jaxon Smith-Njigba (WR1) 251.2, Rome Odunze (WR17) 130.4, Brock Bowers (TE4) 124.8
-// this week: Rome Odunze (WR4) 27.4, Jonah Coleman (RB9) 15.8, Travis Etienne Jr. (RB13) 12.9
-Quite the run the past few weeks but will need a lot to make it into the playoffs.
+6. NShah19
+// 12-14, 1526.78 PF, streak L3 | Ja'Marr Chase (WR3) 192.6, Rhamondre Stevenson (RB15) 154.3, Drake London (WR13) 146.1
+// this week: Ja'Marr Chase (WR6) 23.2, Drake London (WR10) 18.8, Khalil Shakir (WR13) 17.5
+Alive but will need a lot to make it into the playoffs.
 
-Even if they go 2-0 next week they still need three things to go their way:
+- If they go 2-0 next week they are in, unless 6 7 also goes 2-0. Even then they can get in if Baltimore goes 0-2 and they outscore Baltimore by 67+.
+- If they go 1-1, they need 6 7 to go 0-2 and to stay ahead on points of Amver if Amver goes 2-0 (Amver would need to outscore them by 38+).
 
-- They have to beat 6 7 by 84+ while 6 7 also lands in the bottom half, to win the points tiebreak.
-- NShah19 has to go 0-2.
-- Whoever wins Amver vs superdiddy has to finish in the bottom half.
-
-1-1 or 0-2 next week and they're out.
+0-2 and they're out.
 
 
 7. superdiddy
@@ -72,15 +69,18 @@ All of the following has to occur:
 1-1 or 0-2 next week and they're out.
 
 
-8. NShah19
-// 12-14, 1526.78 PF, streak L3 | Ja'Marr Chase (WR3) 192.6, Rhamondre Stevenson (RB15) 154.3, Drake London (WR13) 146.1
-// this week: Ja'Marr Chase (WR6) 23.2, Drake London (WR10) 18.8, Khalil Shakir (WR13) 17.5
-Alive but will need a lot to make it into the playoffs.
+8. Ankitty
+// 11-15, 1366.78 PF, streak W3 | Jaxon Smith-Njigba (WR1) 251.2, Rome Odunze (WR17) 130.4, Brock Bowers (TE4) 124.8
+// this week: Rome Odunze (WR4) 27.4, Jonah Coleman (RB9) 15.8, Travis Etienne Jr. (RB13) 12.9
+Quite the run the past few weeks but will need a lot to make it into the playoffs.
 
-- If they go 2-0 next week they are in, unless 6 7 also goes 2-0. Even then they can get in if Baltimore goes 0-2 and they outscore Baltimore by 67+.
-- If they go 1-1, they need 6 7 to go 0-2 and to stay ahead on points of Amver if Amver goes 2-0 (Amver would need to outscore them by 38+).
+Even if they go 2-0 next week they still need three things to go their way:
 
-0-2 and they're out.
+- They have to beat 6 7 by 84+ while 6 7 also lands in the bottom half, to win the points tiebreak.
+- NShah19 has to go 0-2.
+- Whoever wins Amver vs superdiddy has to finish in the bottom half.
+
+1-1 or 0-2 next week and they're out.
 
 
 9. Amver Alert🚨
@@ -98,7 +98,7 @@ Alive but will need a lot to make it into the playoffs.
 10. Baltimore Avians
 // 14-12, 1593.48 PF, streak W1 | Joe Burrow (QB1) 288.6, Bijan Robinson (RB4) 217.7, Jaylen Warren (RB16) 154.1
 // this week: Zach Charbonnet (RB1) 25.5, James Cook III (RB12) 13.3, Bijan Robinson (RB14) 12.2
-Alive but will need to move many mountains to even make it into the playoffs
+Alive (somehow) but will need to move many mountains to even make it into the playoffs
 
 - If they go 2-0 or 1-1 next week they are in.
 - 0-2 still gets them in unless everything breaks wrong:
