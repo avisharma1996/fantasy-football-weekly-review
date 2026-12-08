@@ -43,7 +43,9 @@ Clinched playoffs but can still drop as low as the 6th seed
 5th seed: If one of these happens:
 -They go 1-1 and Baltimore Avians go 2-0.
 -They go 0-2 and either Baltimore Avians go 1-1 or better, or 6 7 goes 2-0 and outscores them by 29+.
--6th seed: If they go 0-2, Baltimore Avians go 1-1 or better, and 6 7 goes 2-0 and outscores them by 29+.
+
+6th seed:
+-If they go 0-2, Baltimore Avians go 1-1 or better, and 6 7 goes 2-0 and outscores them by 29+.
 
 
 5. 6 7
