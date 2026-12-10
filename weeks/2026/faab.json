@@ -2195,8 +2195,8 @@
    "at": 1793430283012,
    "pts": 28.6,
    "started": 0.0,
-   "weeks": 6,
-   "active": true,
+   "weeks": 5,
+   "active": false,
    "name": "Seth McGowan",
    "pos": "RB",
    "outbid": []
@@ -3490,6 +3490,142 @@
    "name": "Drew Stevens",
    "pos": "K",
    "outbid": []
+  },
+  {
+   "week": 14,
+   "player": "11729",
+   "roster": "10",
+   "bid": 20,
+   "at": 1796804124801,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Sione Vaki",
+   "pos": "RB",
+   "outbid": [
+    {
+     "roster": "6",
+     "bid": 19
+    }
+   ]
+  },
+  {
+   "week": 14,
+   "player": "CHI",
+   "roster": "6",
+   "bid": 19,
+   "at": 1796804124801,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Chicago Bears D/ST",
+   "pos": "DEF",
+   "outbid": [
+    {
+     "roster": "9",
+     "bid": 12
+    },
+    {
+     "roster": "1",
+     "bid": 0
+    }
+   ]
+  },
+  {
+   "week": 14,
+   "player": "11579",
+   "roster": "9",
+   "bid": 10,
+   "at": 1796804124801,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Audric Estime",
+   "pos": "RB",
+   "outbid": [
+    {
+     "roster": "10",
+     "bid": 5
+    }
+   ]
+  },
+  {
+   "week": 14,
+   "player": "CLE",
+   "roster": "1",
+   "bid": 0,
+   "at": 1796804124801,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Cleveland Browns D/ST",
+   "pos": "DEF",
+   "outbid": []
+  },
+  {
+   "week": 14,
+   "player": "13150",
+   "roster": "10",
+   "bid": 0,
+   "at": 1796804124801,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Darius Cooper",
+   "pos": "WR",
+   "outbid": []
+  },
+  {
+   "week": 14,
+   "player": "5119",
+   "roster": "10",
+   "bid": 0,
+   "at": 1796804124801,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Jason Sanders",
+   "pos": "K",
+   "outbid": []
+  },
+  {
+   "week": 14,
+   "player": "2505",
+   "roster": "10",
+   "bid": 0,
+   "at": 1796804124801,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Darren Waller",
+   "pos": "TE",
+   "outbid": []
+  },
+  {
+   "week": 14,
+   "player": "12185",
+   "roster": "1",
+   "bid": 0,
+   "at": 1796804124801,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Spencer Shrader",
+   "pos": "K",
+   "outbid": [
+    {
+     "roster": "10",
+     "bid": 0
+    }
+   ]
   }
  ],
  "trades": [

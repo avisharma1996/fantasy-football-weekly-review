@@ -1,8 +1,8 @@
 {
  "teams": {
   "1": {
-   "waiver": 39,
-   "drops": 44,
+   "waiver": 41,
+   "drops": 46,
    "free_agent": 7,
    "trades": 2
   },
@@ -18,8 +18,8 @@
    "free_agent": 5
   },
   "9": {
-   "waiver": 25,
-   "drops": 27,
+   "waiver": 26,
+   "drops": 28,
    "free_agent": 2
   },
   "5": {
@@ -30,13 +30,13 @@
   },
   "6": {
    "free_agent": 3,
-   "drops": 36,
+   "drops": 37,
    "trades": 3,
-   "waiver": 33
+   "waiver": 34
   },
   "10": {
-   "waiver": 23,
-   "drops": 29,
+   "waiver": 27,
+   "drops": 32,
    "free_agent": 6,
    "trades": 1
   },
@@ -81,6 +81,17 @@
    "adds": 5
   },
   {
+   "name": "Cleveland Browns D/ST",
+   "pos": "DEF",
+   "teams": [
+    "5",
+    "6",
+    "11",
+    "1"
+   ],
+   "adds": 5
+  },
+  {
    "name": "DeMario Douglas",
    "pos": "WR",
    "teams": [
@@ -109,16 +120,6 @@
     "12",
     "1",
     "3"
-   ],
-   "adds": 4
-  },
-  {
-   "name": "Cleveland Browns D/ST",
-   "pos": "DEF",
-   "teams": [
-    "5",
-    "6",
-    "11"
    ],
    "adds": 4
   },
