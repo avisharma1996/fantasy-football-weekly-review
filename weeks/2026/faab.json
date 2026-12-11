@@ -3626,6 +3626,39 @@
      "bid": 0
     }
    ]
+  },
+  {
+   "week": 14,
+   "player": "12520",
+   "roster": "1",
+   "bid": 0,
+   "at": 1796889900298,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Xavier Restrepo",
+   "pos": "WR",
+   "outbid": []
+  },
+  {
+   "week": 14,
+   "player": "12492",
+   "roster": "6",
+   "bid": 0,
+   "at": 1796889900298,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Pat Bryant",
+   "pos": "WR",
+   "outbid": [
+    {
+     "roster": "1",
+     "bid": 0
+    }
+   ]
   }
  ],
  "trades": [

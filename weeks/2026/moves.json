@@ -1,8 +1,8 @@
 {
  "teams": {
   "1": {
-   "waiver": 41,
-   "drops": 46,
+   "waiver": 42,
+   "drops": 47,
    "free_agent": 7,
    "trades": 2
   },
@@ -30,9 +30,9 @@
   },
   "6": {
    "free_agent": 3,
-   "drops": 37,
+   "drops": 38,
    "trades": 3,
-   "waiver": 34
+   "waiver": 35
   },
   "10": {
    "waiver": 27,
@@ -58,7 +58,7 @@
   },
   "12": {
    "waiver": 16,
-   "drops": 18,
+   "drops": 21,
    "free_agent": 3,
    "trades": 1
   },
