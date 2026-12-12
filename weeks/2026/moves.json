@@ -7,8 +7,8 @@
    "trades": 2
   },
   "7": {
-   "waiver": 15,
-   "drops": 19,
+   "waiver": 16,
+   "drops": 20,
    "trades": 3,
    "free_agent": 4
   },
@@ -19,7 +19,7 @@
   },
   "9": {
    "waiver": 26,
-   "drops": 28,
+   "drops": 29,
    "free_agent": 2
   },
   "5": {
@@ -57,7 +57,7 @@
    "free_agent": 9
   },
   "12": {
-   "waiver": 16,
+   "waiver": 17,
    "drops": 21,
    "free_agent": 3,
    "trades": 1
@@ -69,6 +69,18 @@
   }
  },
  "players": [
+  {
+   "name": "Matt Gay",
+   "pos": "K",
+   "teams": [
+    "11",
+    "2",
+    "9",
+    "3",
+    "7"
+   ],
+   "adds": 5
+  },
   {
    "name": "Michael Mayer",
    "pos": "TE",
@@ -99,17 +111,6 @@
     "10",
     "6",
     "1"
-   ],
-   "adds": 4
-  },
-  {
-   "name": "Matt Gay",
-   "pos": "K",
-   "teams": [
-    "11",
-    "2",
-    "9",
-    "3"
    ],
    "adds": 4
   },

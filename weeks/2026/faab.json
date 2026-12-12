@@ -3659,6 +3659,34 @@
      "bid": 0
     }
    ]
+  },
+  {
+   "week": 14,
+   "player": "6083",
+   "roster": "7",
+   "bid": 0,
+   "at": 1796976292683,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Matt Gay",
+   "pos": "K",
+   "outbid": []
+  },
+  {
+   "week": 14,
+   "player": "BAL",
+   "roster": "12",
+   "bid": 0,
+   "at": 1796976292683,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Baltimore Ravens D/ST",
+   "pos": "DEF",
+   "outbid": []
   }
  ],
  "trades": [
