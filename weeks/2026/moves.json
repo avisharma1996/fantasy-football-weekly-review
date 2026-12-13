@@ -1,8 +1,8 @@
 {
  "teams": {
   "1": {
-   "waiver": 42,
-   "drops": 47,
+   "waiver": 43,
+   "drops": 48,
    "free_agent": 7,
    "trades": 2
   },
@@ -18,8 +18,8 @@
    "free_agent": 5
   },
   "9": {
-   "waiver": 26,
-   "drops": 29,
+   "waiver": 29,
+   "drops": 31,
    "free_agent": 2
   },
   "5": {
@@ -115,6 +115,17 @@
    "adds": 4
   },
   {
+   "name": "Mike Gesicki",
+   "pos": "TE",
+   "teams": [
+    "11",
+    "5",
+    "10",
+    "9"
+   ],
+   "adds": 4
+  },
+  {
    "name": "Green Bay Packers D/ST",
    "pos": "DEF",
    "teams": [
@@ -123,6 +134,16 @@
     "3"
    ],
    "adds": 4
+  },
+  {
+   "name": "Tampa Bay Buccaneers D/ST",
+   "pos": "DEF",
+   "teams": [
+    "5",
+    "6",
+    "9"
+   ],
+   "adds": 3
   },
   {
    "name": "Jake Ferguson",
@@ -151,26 +172,6 @@
     "1",
     "8",
     "11"
-   ],
-   "adds": 3
-  },
-  {
-   "name": "Alvin Kamara",
-   "pos": "RB",
-   "teams": [
-    "10",
-    "6",
-    "5"
-   ],
-   "adds": 3
-  },
-  {
-   "name": "Sam Darnold",
-   "pos": "QB",
-   "teams": [
-    "9",
-    "8",
-    "7"
    ],
    "adds": 3
   }
