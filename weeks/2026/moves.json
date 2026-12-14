@@ -2,8 +2,8 @@
  "teams": {
   "1": {
    "waiver": 43,
-   "drops": 48,
-   "free_agent": 7,
+   "drops": 50,
+   "free_agent": 9,
    "trades": 2
   },
   "7": {
@@ -14,8 +14,8 @@
   },
   "8": {
    "waiver": 10,
-   "drops": 14,
-   "free_agent": 5
+   "drops": 15,
+   "free_agent": 6
   },
   "9": {
    "waiver": 29,
@@ -30,19 +30,19 @@
   },
   "6": {
    "free_agent": 3,
-   "drops": 38,
+   "drops": 39,
    "trades": 3,
    "waiver": 35
   },
   "10": {
    "waiver": 27,
-   "drops": 32,
-   "free_agent": 6,
+   "drops": 35,
+   "free_agent": 9,
    "trades": 1
   },
   "2": {
-   "free_agent": 1,
-   "drops": 8,
+   "free_agent": 2,
+   "drops": 9,
    "waiver": 7,
    "trades": 1
   },
@@ -63,8 +63,8 @@
    "trades": 1
   },
   "4": {
-   "free_agent": 3,
-   "drops": 8,
+   "free_agent": 4,
+   "drops": 9,
    "waiver": 4
   }
  },
