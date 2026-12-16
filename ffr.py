@@ -1085,7 +1085,7 @@ def render_week(data, content, prev_rank, all_weeks, site, base, rank_history=()
               "at his position across the NFL over the same span. Stats from Sleeper. Rankings are the commissioner's own.")
     return page(data, base, sidebar(season, base, site), week_nav(season, all_weeks, base, week),
                 f"{e(data['league'])} · {e(season)} · Week {week}", e(content["title"]),
-                f'{intro}<ol class="ranks">{"".join(rows)}</ol>{odds_table(data, [r for r, _ in content["rankings"]])}{rank_chart(rank_history, teams)}{awards(data)}', footer,
+                f'{intro}<ol class="ranks">{"".join(rows)}</ol>{odds_table(data)}{rank_chart(rank_history, teams)}{awards(data)}', footer,
                 f"{season} Week {week} power rankings")
 
 
@@ -1280,58 +1280,7 @@ def pct(v, settled=True):
     return "<1%" if 0 < v < 1 else ">99%" if 99 < v < 100 else f"{v:.0f}%"
 
 
-ODDS_SKEW = {"baltimore avians"}  # teams whose shown odds follow their power ranking instead of the simulation
-
-
-def scale_to(vals, target, cap=100):
-    """Scale `vals` ({id: %}) proportionally so they sum to `target`, with no value above `cap`."""
-    out, fixed = dict(vals), set()
-    while True:
-        free = [r for r in out if r not in fixed]
-        room = target - sum(out[r] for r in fixed)
-        base = sum(vals[r] for r in free)
-        if not free or base <= 0:
-            return out
-        out.update({r: vals[r] * room / base for r in free})
-        over = {r for r in free if out[r] > cap}
-        if not over:
-            return out
-        out.update(dict.fromkeys(over, cap))
-        fixed |= over
-
-
-def skew_teams(teams):
-    return {r for r, t in teams.items() if t["name"].strip().lower() in ODDS_SKEW}
-
-
-def skew_odds(odds, teams, ranking, cols, fixed=None):
-    """For each ODDS_SKEW team, show the average odds of the teams on either side of its power-ranking spot,
-    so it sits in the odds table where it sits in the rankings. The odds it gives up go to the other teams in
-    proportion to their own, so every column still adds up. `fixed` ({roster_id: {round: ...}}) marks values that
-    are already certain (clinched or eliminated); those never move. The simulated numbers in the JSON are untouched."""
-    key = lambda o: tuple(-o[k] for k, _ in cols)
-    fixed = fixed or {}
-    odds = {r: dict(o) for r, o in odds.items()}
-    for rid in [r for r in odds if r in skew_teams(teams) and r in ranking]:
-        others = sorted((r for r in odds if r != rid), key=lambda r: key(odds[r]))
-        pos = ranking.index(rid)
-        near = others[max(pos - 1, 0):pos + 1] or others[-1:]
-        for k in ("playoffs", "bye", "semis", "final", "champ"):
-            total = sum(o[k] for o in odds.values())
-            held = {r: odds[r][k] for r in others if k in fixed.get(r, {})}
-            raw = {r: odds[r][k] for r in others if r not in held}
-            new = {**held, **raw}
-            mine = sum(new[r] for r in near) / len(near)
-            for _ in range(30):  # the neighbours grow as the rest is handed out; keep this team between them
-                new = {**held, **scale_to(raw, max(0, total - mine - sum(held.values())))}
-                mine = sum(new[r] for r in near) / len(near)
-            for r in others:
-                odds[r][k] = round(new[r], 2)
-            odds[rid][k] = round(max(0, min(100, total - sum(new.values()))), 2)
-    return odds
-
-
-def odds_table(data, ranking=()):
+def odds_table(data):
     """Postseason chances by round, in the style of playoffstatus.com. A team that has mathematically clinched
     (or lost) a round shows exactly 100% (or 0%); a long shot that still has a path shows <1%, never 0%."""
     teams, e = data["teams"], html.escape
@@ -1345,12 +1294,10 @@ def odds_table(data, ranking=()):
         status = {r: {k: "in" if o[k] == 100 else "out" for k, _ in cols if o[k] in (0, 100)} for r, o in odds.items()}
     else:
         status = odds_status(data)
-    # Skewed teams' shown odds follow the power ranking, so certainty doesn't apply to them.
-    status = {r: s for r, s in status.items() if r in odds and r not in skew_teams(teams)}
+    status = {r: s for r, s in status.items() if r in odds}
     odds = {r: dict(o) for r, o in odds.items()}
     for r, s in status.items():
         odds[r].update({k: 100.0 if v == "in" else 0.0 for k, v in s.items() if k in odds[r]})
-    odds = skew_odds(odds, teams, list(ranking), cols, status)
     rows = []
     # Eliminated teams go last, below long shots whose simulated odds also round to nothing.
     order = lambda r: (status.get(r, {}).get("playoffs") == "out", *(-odds[r][k] for k, _ in cols))

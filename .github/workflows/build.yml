@@ -1,4 +1,4 @@
-# Rebuilds docs/ whenever a published week file changes, e.g. after "Publish" on the admin page.
+# Rebuilds docs/ whenever a published week file or ffr.py changes, e.g. after "Publish" on the admin page.
 name: Build site
 
 on:
@@ -6,6 +6,7 @@ on:
     branches: [main]
     paths:
       - "weeks/*/week-*.txt"
+      - "ffr.py"
   workflow_dispatch:
 
 permissions:
