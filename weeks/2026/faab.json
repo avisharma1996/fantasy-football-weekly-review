@@ -3743,6 +3743,80 @@
    "name": "Mike Gesicki",
    "pos": "TE",
    "outbid": []
+  },
+  {
+   "week": 15,
+   "player": "9506",
+   "roster": "8",
+   "bid": 37,
+   "at": 1797408889589,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Sean Tucker",
+   "pos": "RB",
+   "outbid": [
+    {
+     "roster": "1",
+     "bid": 0
+    },
+    {
+     "roster": "1",
+     "bid": 0
+    },
+    {
+     "roster": "7",
+     "bid": 0
+    }
+   ]
+  },
+  {
+   "week": 15,
+   "player": "GB",
+   "roster": "5",
+   "bid": 12,
+   "at": 1797408889589,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Green Bay Packers D/ST",
+   "pos": "DEF",
+   "outbid": []
+  },
+  {
+   "week": 15,
+   "player": "12787",
+   "roster": "1",
+   "bid": 0,
+   "at": 1797408889589,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Josh Williams",
+   "pos": "RB",
+   "outbid": [
+    {
+     "roster": "1",
+     "bid": 0
+    }
+   ]
+  },
+  {
+   "week": 15,
+   "player": "7694",
+   "roster": "1",
+   "bid": 0,
+   "at": 1797408889589,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Tommy Tremble",
+   "pos": "TE",
+   "outbid": []
   }
  ],
  "trades": [

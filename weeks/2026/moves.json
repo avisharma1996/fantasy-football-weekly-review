@@ -1,8 +1,8 @@
 {
  "teams": {
   "1": {
-   "waiver": 43,
-   "drops": 50,
+   "waiver": 45,
+   "drops": 52,
    "free_agent": 9,
    "trades": 2
   },
@@ -13,8 +13,8 @@
    "free_agent": 4
   },
   "8": {
-   "waiver": 10,
-   "drops": 15,
+   "waiver": 11,
+   "drops": 16,
    "free_agent": 6
   },
   "9": {
@@ -23,8 +23,8 @@
    "free_agent": 2
   },
   "5": {
-   "waiver": 16,
-   "drops": 17,
+   "waiver": 17,
+   "drops": 18,
    "free_agent": 1,
    "trades": 1
   },
@@ -93,6 +93,17 @@
    "adds": 5
   },
   {
+   "name": "Green Bay Packers D/ST",
+   "pos": "DEF",
+   "teams": [
+    "12",
+    "1",
+    "3",
+    "5"
+   ],
+   "adds": 5
+  },
+  {
    "name": "Cleveland Browns D/ST",
    "pos": "DEF",
    "teams": [
@@ -122,16 +133,6 @@
     "5",
     "10",
     "9"
-   ],
-   "adds": 4
-  },
-  {
-   "name": "Green Bay Packers D/ST",
-   "pos": "DEF",
-   "teams": [
-    "12",
-    "1",
-    "3"
    ],
    "adds": 4
   },
