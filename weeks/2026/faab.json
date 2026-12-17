@@ -3817,6 +3817,48 @@
    "name": "Tommy Tremble",
    "pos": "TE",
    "outbid": []
+  },
+  {
+   "week": 15,
+   "player": "WAS",
+   "roster": "6",
+   "bid": 0,
+   "at": 1797494691231,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Washington Commanders D/ST",
+   "pos": "DEF",
+   "outbid": []
+  },
+  {
+   "week": 15,
+   "player": "13317",
+   "roster": "1",
+   "bid": 0,
+   "at": 1797494691231,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Ted Hurst III",
+   "pos": "WR",
+   "outbid": []
+  },
+  {
+   "week": 15,
+   "player": "11786",
+   "roster": "8",
+   "bid": 0,
+   "at": 1797494691231,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Cam Little",
+   "pos": "K",
+   "outbid": []
   }
  ],
  "trades": [

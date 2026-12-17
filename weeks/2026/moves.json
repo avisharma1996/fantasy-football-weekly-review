@@ -1,8 +1,8 @@
 {
  "teams": {
   "1": {
-   "waiver": 45,
-   "drops": 52,
+   "waiver": 46,
+   "drops": 53,
    "free_agent": 9,
    "trades": 2
   },
@@ -13,13 +13,13 @@
    "free_agent": 4
   },
   "8": {
-   "waiver": 11,
-   "drops": 16,
+   "waiver": 12,
+   "drops": 17,
    "free_agent": 6
   },
   "9": {
    "waiver": 29,
-   "drops": 31,
+   "drops": 32,
    "free_agent": 2
   },
   "5": {
@@ -30,9 +30,9 @@
   },
   "6": {
    "free_agent": 3,
-   "drops": 39,
+   "drops": 40,
    "trades": 3,
-   "waiver": 35
+   "waiver": 36
   },
   "10": {
    "waiver": 27,
@@ -137,6 +137,16 @@
    "adds": 4
   },
   {
+   "name": "Cam Little",
+   "pos": "K",
+   "teams": [
+    "6",
+    "1",
+    "8"
+   ],
+   "adds": 4
+  },
+  {
    "name": "Tampa Bay Buccaneers D/ST",
    "pos": "DEF",
    "teams": [
@@ -163,16 +173,6 @@
     "9",
     "1",
     "10"
-   ],
-   "adds": 3
-  },
-  {
-   "name": "Emmett Johnson",
-   "pos": "RB",
-   "teams": [
-    "1",
-    "8",
-    "11"
    ],
    "adds": 3
   }

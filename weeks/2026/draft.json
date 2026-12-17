@@ -931,7 +931,7 @@
    "keeper": false
   },
   {
-   "kept": true,
+   "kept": false,
    "team_pts": 86.1,
    "team_weeks": 14,
    "round": 5,
