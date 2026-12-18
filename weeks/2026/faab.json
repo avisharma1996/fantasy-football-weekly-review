@@ -3859,6 +3859,20 @@
    "name": "Cam Little",
    "pos": "K",
    "outbid": []
+  },
+  {
+   "week": 15,
+   "player": "167",
+   "roster": "8",
+   "bid": 0,
+   "at": 1797581097662,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Tom Brady",
+   "pos": "QB",
+   "outbid": []
   }
  ],
  "trades": [
