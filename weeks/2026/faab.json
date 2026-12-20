@@ -3787,6 +3787,20 @@
   },
   {
    "week": 15,
+   "player": "12522",
+   "roster": "11",
+   "bid": 6,
+   "at": 1797753918324,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Cam Ward",
+   "pos": "QB",
+   "outbid": []
+  },
+  {
+   "week": 15,
    "player": "12787",
    "roster": "1",
    "bid": 0,
