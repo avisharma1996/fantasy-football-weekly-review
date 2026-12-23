@@ -18,8 +18,8 @@
    "free_agent": 6
   },
   "9": {
-   "waiver": 29,
-   "drops": 32,
+   "waiver": 31,
+   "drops": 33,
    "free_agent": 2
   },
   "5": {
@@ -35,8 +35,8 @@
    "waiver": 36
   },
   "10": {
-   "waiver": 27,
-   "drops": 35,
+   "waiver": 29,
+   "drops": 37,
    "free_agent": 9,
    "trades": 1
   },
@@ -147,6 +147,16 @@
    "adds": 4
   },
   {
+   "name": "Quentin Johnston",
+   "pos": "WR",
+   "teams": [
+    "12",
+    "10",
+    "3"
+   ],
+   "adds": 4
+  },
+  {
    "name": "Tampa Bay Buccaneers D/ST",
    "pos": "DEF",
    "teams": [
@@ -163,16 +173,6 @@
     "6",
     "5",
     "7"
-   ],
-   "adds": 3
-  },
-  {
-   "name": "Malik Washington",
-   "pos": "WR",
-   "teams": [
-    "9",
-    "1",
-    "10"
    ],
    "adds": 3
   }

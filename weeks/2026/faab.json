@@ -3887,6 +3887,67 @@
    "name": "Tom Brady",
    "pos": "QB",
    "outbid": []
+  },
+  {
+   "week": 16,
+   "player": "7021",
+   "roster": "10",
+   "bid": 4,
+   "at": 1798013736363,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Rico Dowdle",
+   "pos": "RB",
+   "outbid": [
+    {
+     "roster": "9",
+     "bid": 0
+    }
+   ]
+  },
+  {
+   "week": 16,
+   "player": "8154",
+   "roster": "9",
+   "bid": 0,
+   "at": 1798013736363,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Brian Robinson Jr.",
+   "pos": "RB",
+   "outbid": []
+  },
+  {
+   "week": 16,
+   "player": "6797",
+   "roster": "9",
+   "bid": 0,
+   "at": 1798013736363,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Justin Herbert",
+   "pos": "QB",
+   "outbid": []
+  },
+  {
+   "week": 16,
+   "player": "9754",
+   "roster": "10",
+   "bid": 0,
+   "at": 1798013736363,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Quentin Johnston",
+   "pos": "WR",
+   "outbid": []
   }
  ],
  "trades": [
