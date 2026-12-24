@@ -3909,6 +3909,20 @@
   },
   {
    "week": 16,
+   "player": "HOU",
+   "roster": "11",
+   "bid": 2,
+   "at": 1798099499309,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Houston Texans D/ST",
+   "pos": "DEF",
+   "outbid": []
+  },
+  {
+   "week": 16,
    "player": "8154",
    "roster": "9",
    "bid": 0,
@@ -3947,6 +3961,20 @@
    "active": false,
    "name": "Quentin Johnston",
    "pos": "WR",
+   "outbid": []
+  },
+  {
+   "week": 16,
+   "player": "7002",
+   "roster": "9",
+   "bid": 0,
+   "at": 1798099499309,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Juwan Johnson",
+   "pos": "TE",
    "outbid": []
   }
  ],
