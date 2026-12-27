@@ -3976,6 +3976,20 @@
    "name": "Juwan Johnson",
    "pos": "TE",
    "outbid": []
+  },
+  {
+   "week": 16,
+   "player": "11533",
+   "roster": "5",
+   "bid": 0,
+   "at": 1798358699210,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Brandon Aubrey",
+   "pos": "K",
+   "outbid": []
   }
  ],
  "trades": [
