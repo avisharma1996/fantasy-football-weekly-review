@@ -57,8 +57,8 @@
    "free_agent": 9
   },
   "12": {
-   "waiver": 17,
-   "drops": 23,
+   "waiver": 20,
+   "drops": 24,
    "free_agent": 3,
    "trades": 1
   },
@@ -147,6 +147,16 @@
    "adds": 4
   },
   {
+   "name": "Buffalo Bills D/ST",
+   "pos": "DEF",
+   "teams": [
+    "11",
+    "12",
+    "1"
+   ],
+   "adds": 4
+  },
+  {
    "name": "Quentin Johnston",
    "pos": "WR",
    "teams": [
@@ -163,16 +173,6 @@
     "5",
     "6",
     "9"
-   ],
-   "adds": 3
-  },
-  {
-   "name": "Jake Ferguson",
-   "pos": "TE",
-   "teams": [
-    "6",
-    "5",
-    "7"
    ],
    "adds": 3
   }

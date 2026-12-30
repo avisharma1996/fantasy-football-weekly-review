@@ -2750,6 +2750,26 @@
   },
   {
    "season": "2026",
+   "week": 16,
+   "bracket": "playoffs",
+   "stage": "Semifinal",
+   "w": "470927114183372800",
+   "w_pts": 144.18,
+   "l": "1129574561793630208",
+   "l_pts": 84.54
+  },
+  {
+   "season": "2026",
+   "week": 16,
+   "bracket": "playoffs",
+   "stage": "Semifinal",
+   "w": "1392294069287256064",
+   "w_pts": 111.76,
+   "l": "1132924651295956992",
+   "l_pts": 86.0
+  },
+  {
+   "season": "2026",
    "week": 15,
    "bracket": "toilet",
    "stage": "Toilet bowl quarterfinal",
@@ -2767,6 +2787,26 @@
    "w_pts": 123.74,
    "l": "1085126678843682816",
    "l_pts": 110.84
+  },
+  {
+   "season": "2026",
+   "week": 16,
+   "bracket": "toilet",
+   "stage": "Toilet bowl semifinal",
+   "w": "1084605692373233664",
+   "w_pts": 103.1,
+   "l": "535242776309989376",
+   "l_pts": 92.1
+  },
+  {
+   "season": "2026",
+   "week": 16,
+   "bracket": "toilet",
+   "stage": "Toilet bowl semifinal",
+   "w": "1085126678843682816",
+   "w_pts": 116.24,
+   "l": "873130597315481600",
+   "l_pts": 73.42
   }
  ]
 }

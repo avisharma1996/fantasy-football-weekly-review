@@ -3990,6 +3990,48 @@
    "name": "Brandon Aubrey",
    "pos": "K",
    "outbid": []
+  },
+  {
+   "week": 17,
+   "player": "BUF",
+   "roster": "12",
+   "bid": 24,
+   "at": 1798618517820,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Buffalo Bills D/ST",
+   "pos": "DEF",
+   "outbid": []
+  },
+  {
+   "week": 17,
+   "player": "12469",
+   "roster": "12",
+   "bid": 0,
+   "at": 1798618517820,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Dylan Sampson",
+   "pos": "RB",
+   "outbid": []
+  },
+  {
+   "week": 17,
+   "player": "1264",
+   "roster": "12",
+   "bid": 0,
+   "at": 1798618517820,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Justin Tucker",
+   "pos": "K",
+   "outbid": []
   }
  ],
  "trades": [
