@@ -35,8 +35,8 @@
    "waiver": 36
   },
   "10": {
-   "waiver": 29,
-   "drops": 37,
+   "waiver": 30,
+   "drops": 38,
    "free_agent": 9,
    "trades": 1
   },
@@ -137,6 +137,16 @@
    "adds": 4
   },
   {
+   "name": "Antonio Williams",
+   "pos": "WR",
+   "teams": [
+    "7",
+    "6",
+    "10"
+   ],
+   "adds": 4
+  },
+  {
    "name": "Cam Little",
    "pos": "K",
    "teams": [
@@ -165,16 +175,6 @@
     "3"
    ],
    "adds": 4
-  },
-  {
-   "name": "Tampa Bay Buccaneers D/ST",
-   "pos": "DEF",
-   "teams": [
-    "5",
-    "6",
-    "9"
-   ],
-   "adds": 3
   }
  ]
 }

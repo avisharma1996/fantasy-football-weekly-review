@@ -4032,6 +4032,20 @@
    "name": "Justin Tucker",
    "pos": "K",
    "outbid": []
+  },
+  {
+   "week": 17,
+   "player": "13301",
+   "roster": "10",
+   "bid": 0,
+   "at": 1798790802658,
+   "pts": 0.0,
+   "started": 0.0,
+   "weeks": 0,
+   "active": false,
+   "name": "Antonio Williams",
+   "pos": "WR",
+   "outbid": []
   }
  ],
  "trades": [
